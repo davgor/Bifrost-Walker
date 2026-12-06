@@ -1,0 +1,9 @@
+{
+  "label": "Unreal Engine 5.9.0 Preview 2",
+  "MajorVersion": 5,
+  "MinorVersion": 9,
+  "PatchVersion": 0,
+  "Changelist": 60738873,
+  "BranchName": "++UE5+Release-5.9",
+  "source": "Epic Games Launcher"
+}
